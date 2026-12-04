@@ -1,7 +1,7 @@
 
 # EXPERIMENT--07-SQUARE-WAVE-GENERATION-AT-THE-OUTPUT-PIN-USING-TIMER
-## Name: ARSHIYA M
-## Roll no: 212224040029
+## Name: SELVARANI S
+## Roll no: 212224040301
 
 ### Aim:
 To generate a PWM wave at the timer pin output and  simuate it on  proteus using an virtual oscilloscope  
